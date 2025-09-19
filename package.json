@@ -1,0 +1,16 @@
+{
+  "name": "tool-avrdude",
+  "version": "8.1.0",
+  "description": "AVRDUDE is a utility to download/upload/manipulate the ROM and EEPROM contents of AVR microcontrollers",
+  "url": "https://github.com/i21Innovation/tool-avrdude",
+  "keywords": [
+    "tools",
+    "uploader",
+    "microchip",
+    "avr"
+  ],
+  "homepage": "https://github.com/avrdudes/avrdude",
+  "system": [
+    "linux_x86_64"
+  ]
+}
